@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ntuntu Sanitations | Enquiry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+			<img src="images/NtuntuSanitations.png" alt="Ntuntu Sanitations Logo" class="logo">
+                <h1><span class="highlight">Ntuntu</span> Sanitations</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="homepage.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="productandservices.html">Products & Services</a></li>
+                    <li class="current"><a href="enquiry.html">Enquiry</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="main">
+        <div class="container">
+            <h2>Request a Free Quote</h2>
+            <p>Interested in our services? Fill out the form below and we will get back to you with a competitive quote within 24 hours.</p>
+
+            <div class="description-widget">
+                <p>Provide us with a few details about your cleaning needs, and we will handle the rest. No obligation, just a free, fair quote.</p>
+            </div>
+
+            <form action="submit_form.php" method="post"> <!-- You can leave this as is or research a simple form submission method later -->
+                <label for="name">Your Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"><br><br>
+
+                <label for="service">Service Needed:</label><br>
+                <select id="service" name="service">
+                    <option value="waste_removal">Waste Removal</option>
+                    <option value="toilet_cleaning">Toilet Sanitization</option>
+                    <option value="garden_cleaning">Garden Cleaning</option>
+                    <option value="office_cleaning">Office Cleaning</option>
+                    <option value="home_cleaning">Home Maintenance Cleaning</option>
+                </select><br><br>
+
+                <label for="message">Message (Describe the job):</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+                <input type="submit" value="Submit Enquiry" class="button">
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Ntuntu Sanitations, Copyright &copy; 2020 - <script>document.write(new Date().getFullYear())</script></p>
+    </footer>
+</body>
+</html>

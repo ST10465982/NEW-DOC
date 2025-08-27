@@ -1,0 +1,174 @@
+/* style.css for Ntuntu Sanitations */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #cd78b7;
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Header & Navigation */
+header {
+    background: #f60baf; /* Primary Green */
+    color: rgb(182, 91, 130);
+    padding-top: 10px;
+    min-height: 50px;
+    border-bottom: #101010 3px solid;
+}
+
+header a {
+    color: #431111;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header ul {
+    margin: 0;
+    padding: 0;
+}
+
+header li {
+    float: left;
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header #branding {
+    float: left;
+}
+
+header #branding h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header .highlight, header .current a {
+    color: #edf0f7; /* Accent Yellow */
+    font-weight: bold;
+}
+
+header a:hover {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+/* Showcase Area */
+#showcase {
+    min-height: 300px;
+    background: url('images/showcase.jpg') no-repeat center center/cover;
+    text-align: center;
+    color: white;
+}
+
+#showcase h1 {
+    margin-top: 70px;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#showcase p {
+    font-size: 20px;
+}
+
+/* Button Styling */
+.button {
+    height: 38px;
+    background: #e70987;
+    border: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-block;
+    line-height: 38px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background: #ffc107;
+    color: #333;
+}
+
+/* Main Content Area */
+#main {
+    padding: 20px 0;
+}
+
+/* Description Widget - AS REQUIRED BY LECTURER */
+.description-widget {
+    margin-top: 20px; /* This is the required rule */
+    padding: 15px;
+    background: #eaeaea;
+    border-left: 4px solid #8b2e69;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #531346;
+    text-align: center;
+}
+/* Logo styling */
+#branding .logo {
+    height: 60px; /* adjust as needed */
+    width: auto;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+/* Services Gallery */
+#services-gallery {
+    padding: 40px 0;
+    background: #f4f6f8;
+    text-align: center;
+}
+
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.service-item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 200px;
+    transition: transform 0.3s;
+}
+
+.service-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.service-item h3 {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.service-item:hover {
+    transform: scale(1.05);
+}
